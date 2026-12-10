@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple Store — demo</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">APPLE STORE</a>
+  <button id="burger" aria-label="Menu">☰</button>
+  <nav id="nav">
+    <a href="#home" data-i="home"></a><a href="#store" data-cat="">Store</a><a href="#store" data-cat="0">iPhone</a><a href="#store" data-cat="1">Mac</a><a href="#store" data-cat="2">iPad</a><a href="#store" data-cat="3">Watch</a><a href="#store" data-cat="4">AirPods</a><a href="#store" data-cat="5" data-i="acc"></a><a href="#contact" data-i="contact"></a>
+  </nav>
+  <div class="tools">
+    <select id="lang" aria-label="Language"><option value="0">UZ</option><option value="1">EN</option><option value="2">RU</option></select>
+    <button id="theme" aria-label="Theme">🌙</button>
+    <button data-a="favs">♡ <b id="favCount">0</b></button>
+    <button data-a="cart">🛍 <b id="count">0</b></button>
+    <span id="auth"></span>
+  </div>
+</header>
+<main>
+  <section id="home" class="hero"><h1>iPhone 17 Pro</h1><p data-i="hero"></p><a class="btn" href="#store" data-cat="0" data-i="buy"></a><img data-p="1" src="images/p2.svg" alt="iPhone 17 Pro"></section>
+  <section><h2 data-i="new"></h2><div class="grid" id="newList"></div></section>
+  <section><h2 data-i="best"></h2><div class="grid" id="bestList"></div></section>
+  <section><h2 data-i="sale"></h2><div class="grid" id="saleList"></div></section>
+  <section><h2 data-i="popular"></h2><div class="grid" id="popList"></div></section>
+  <section><h2 data-i="news"></h2><div class="news" id="newsList"></div></section>
+  <section id="store">
+    <h2>Store</h2>
+    <div class="filters">
+      <input type="search" id="search" data-ph="search"><select id="cat"></select><select id="sort"></select>
+      <label><input type="checkbox" id="onlyNew"> <span data-i="new"></span></label><button id="reset" data-i="reset"></button>
+    </div>
+    <div class="grid" id="list"></div>
+  </section>
+  <section id="contact"><h2 data-i="contact"></h2><p><a href="tel:+998900000000">+998 90 000 00 00</a> | <a href="mailto:info@example.com">info@example.com</a></p><form id="contactForm" novalidate></form></section>
+</main>
+<footer><b>APPLE STORE</b><p data-i="disclaimer"></p><a href="#home" data-i="up"></a></footer>
+<dialog id="modal"><button class="close" aria-label="Close">✕</button><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
